@@ -1,0 +1,24 @@
+== Log statistics
+=== General information
+[cols="2*", options="header"]
+|===
+| Metrics   | Value
+
+
+| File(s) | *.txt
+| File(s) | 2text.txt
+| Filter field | address | Filter value | 14.14.14.14| Start date | 2024-01-01| End date | 2024-05-17| Number of requests | 1| Average response size | 25| 50p answer size | 25| 95p answer size | 25
+
+|===
+=== Requested resources
+[cols="2*", options="header"]
+|===
+| Resource | Quantity
+| /downloads/product_1 | 1
+|===
+=== Response codes
+[cols="3*", options="header"]
+|===
+| Code | Name | Quantity
+| 304 | Not Modified | 1
+|===

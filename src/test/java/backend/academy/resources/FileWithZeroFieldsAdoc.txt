@@ -1,0 +1,21 @@
+== Log statistics
+=== General information
+[cols="2*", options="header"]
+|===
+| Metrics   | Value
+
+
+| File(s) | FileWithZeroFieldsAdoc.txt
+| Start date | -| End date | -| Number of requests | 0| Average response size | 0| 50p answer size | 0| 95p answer size | 0
+
+|===
+=== Requested resources
+[cols="2*", options="header"]
+|===
+| Resource | Quantity
+|===
+=== Response codes
+[cols="3*", options="header"]
+|===
+| Code | Name | Quantity
+|===

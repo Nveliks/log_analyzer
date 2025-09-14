@@ -1,0 +1,2 @@
+21:17:09.996 [1;31mERROR[m [main           ] d.academy.connections.UrlConnection -- [1;31mWrongParametersArgument: https://raw.githubusercontent.com/elastic/examples/master/Common20Data%20Formats/nginx_logs/nginx_logs[m
+21:17:10.008 [1;31mERROR[m [main           ] academy.connections.LocalConnection -- [1;31mNo connection found[m

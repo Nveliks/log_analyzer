@@ -1,0 +1,17 @@
+### Log statistics
+#### General information
+| Metrics | Value |
+|:---------------------:|-------------:|
+| File(s) | FileWithZeroFieldsMarkdown.txt |
+| Start date | - |
+| End date | - |
+| Number of requests | 0 |
+| Average response size | 0|
+| 50p answer size | 0 |
+| 95p answer size | 0 |
+#### Requested resources
+| Resource | Quantity |
+|:---------------:|-----------:|
+ #### Response codes
+| Code | Name | Quantity |
+|:---:|:---------------------:|-----------:|
